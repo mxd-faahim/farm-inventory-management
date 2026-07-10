@@ -1,0 +1,176 @@
+/* ===== Basic Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f1e9;
+  color: #2e3d2b;
+  line-height: 1.6;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+  background-color: #3b5c34;
+  padding: 20px;
+  text-align: center;
+  color: #ffffff;
+}
+
+header h1 {
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 14px;
+  color: #d9e8d5;
+}
+
+nav {
+  background-color: #2e4728;
+  text-align: center;
+  padding: 10px 0;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+nav a:hover {
+  color: #f2c14e;
+}
+
+/* ===== Main Content Container ===== */
+main {
+  max-width: 900px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: #ffffff;
+  border: 1px solid #d6d0c4;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 25px;
+}
+
+h2 {
+  color: #3b5c34;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #f2c14e;
+  padding-bottom: 8px;
+}
+
+/* ===== Home Page Hero ===== */
+.hero {
+  background-color: #e6efe1;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.hero h2 {
+  border: none;
+}
+
+.hero-stats {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-box {
+  background-color: #3b5c34;
+  color: #ffffff;
+  padding: 15px 25px;
+  border-radius: 6px;
+  margin: 10px;
+  min-width: 140px;
+}
+
+.stat-box h3 {
+  font-size: 24px;
+}
+
+/* ===== Inventory Table ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #d6d0c4;
+  padding: 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #3b5c34;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f4f1e9;
+}
+
+.status-low {
+  color: #b3261e;
+  font-weight: bold;
+}
+
+.status-ok {
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+/* ===== Form Styling ===== */
+form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+form input,
+form select,
+form textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #b8b2a3;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+form button {
+  margin-top: 20px;
+  background-color: #3b5c34;
+  color: #ffffff;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+form button:hover {
+  background-color: #2e4728;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: #2e4728;
+  color: #d9e8d5;
+  text-align: center;
+  padding: 15px;
+  font-size: 13px;
+}

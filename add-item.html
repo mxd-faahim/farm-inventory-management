@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Item | Farm Inventory Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>🌾 Farm Inventory Management System</h1>
+    <p>Track crops, seeds, tools, and livestock supplies in one place</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="add-item.html">Add Item</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>Add New Inventory Item</h2>
+      <p>Fill in the details below to register a new item in the farm inventory.
+         (This form is for demonstration &mdash; it does not save data yet, since
+         that requires a backend and database, which is a future extension of
+         this project.)</p>
+
+      <form>
+        <label for="itemName">Item Name</label>
+        <input type="text" id="itemName" name="itemName" placeholder="e.g. Wheat Seeds" required>
+
+        <label for="category">Category</label>
+        <select id="category" name="category">
+          <option value="seeds">Seeds</option>
+          <option value="fertilizer">Fertilizer</option>
+          <option value="fuel">Fuel</option>
+          <option value="tools">Tools</option>
+          <option value="livestock">Livestock</option>
+          <option value="chemicals">Chemicals</option>
+        </select>
+
+        <label for="quantity">Quantity</label>
+        <input type="number" id="quantity" name="quantity" placeholder="e.g. 50" required>
+
+        <label for="unit">Unit</label>
+        <input type="text" id="unit" name="unit" placeholder="e.g. kg, litres, bags, units">
+
+        <label for="notes">Notes</label>
+        <textarea id="notes" name="notes" rows="4" placeholder="Any extra details about this item"></textarea>
+
+        <button type="submit">Add Item</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Farm Inventory Management System | Mini Project</p>
+  </footer>
+
+</body>
+</html>
